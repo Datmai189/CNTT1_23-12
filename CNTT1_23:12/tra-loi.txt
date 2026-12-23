@@ -1,0 +1,19 @@
+Họ tên Mai Quốc Đạt
+Mã sinh viên B26DTCN127
+Lớp CNTT1
+Mã đề A
+
+BÀI THAM KHẢO
+
+Câu 1
+HTML tải được nhưng đường dẫn CSS sai . Sửa thành
+<link rel="stylesheet" href="css/style.css">
+Câu 2
+Trước khi sửa, URL là /tim?buoi=sang
+<label for="q">Từ khóa</label>
+<input id="q" na me="q" value="anh pho">
+Sau khi sửa, URL là /tim?q=anh+pho&buoi=sang
+Câu 3
+A màu teal vì .note ưu tiên hơn p. B màu purple vì chỉ khớp p.
+Thêm vào cuối tệp CSS
+.note { color: navy; }
